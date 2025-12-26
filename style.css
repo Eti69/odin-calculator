@@ -1,0 +1,46 @@
+*{
+
+    box-sizing: border-box;
+}
+
+
+
+#calculator{
+ width: min(60%, 600px);
+ padding: 20px;
+ border-radius: 20px;
+ border: 2px solid black;
+
+
+}
+
+#display{
+    padding: 20px;
+    width: 100%;
+    background-color: rgb(200,200,200);
+    margin-bottom: 20px;
+    text-align: right;
+
+
+
+}
+
+
+#buttonsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+   
+}
+
+button{
+    padding: 20px;
+}
+
+#buttonsContainer button{
+    flex-basis: 20%;
+    margin: 1%;
+    flex-grow: 1;
+    font-size: 1.5rem;
+
+}
